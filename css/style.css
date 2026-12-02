@@ -1,0 +1,155 @@
+/* ===== Reset & base ===== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #f4f6f8;
+  color: #222;
+  line-height: 1.5;
+  padding-bottom: 40px;
+}
+a { color: #1976d2; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ===== Header / nav ===== */
+header {
+  background: #2e7d32;
+  color: #fff;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+header .logo { font-weight: bold; font-size: 1.2rem; }
+header nav a {
+  color: #fff;
+  margin-left: 16px;
+  font-size: 0.95rem;
+}
+header nav a.active { text-decoration: underline; font-weight: bold; }
+
+/* ===== Main container ===== */
+main {
+  max-width: 700px;
+  margin: 24px auto;
+  background: #fff;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+h1 { font-size: 1.4rem; margin-bottom: 16px; color: #2e7d32; }
+h2 { font-size: 1.1rem; margin-bottom: 12px; }
+
+/* ===== Forms ===== */
+label { display: block; margin: 12px 0 4px; font-weight: 600; font-size: 0.9rem; }
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="file"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+textarea { resize: vertical; min-height: 80px; }
+
+/* Map placeholder */
+.map-area {
+  background: #e0e0e0;
+  border: 2px dashed #999;
+  border-radius: 6px;
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #555;
+  font-size: 0.95rem;
+  margin-top: 6px;
+  cursor: pointer;
+}
+.map-area:hover { background: #d5d5d5; }
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 6px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  text-align: center;
+}
+.btn-primary { background: #2e7d32; color: #fff; }
+.btn-primary:hover { background: #256428; }
+.btn-secondary { background: #e0e0e0; color: #333; }
+.btn-secondary:hover { background: #cfcfcf; }
+.btn-small { padding: 6px 12px; font-size: 0.85rem; }
+
+.actions {
+  margin-top: 24px;
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+
+/* ===== Report cards (My Reports) ===== */
+.report-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 14px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.report-card .info strong { display: block; margin-bottom: 4px; }
+.status {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.status.pending   { background: #fff3cd; color: #856404; }
+.status.inprogress{ background: #cce5ff; color: #004085; }
+.status.collected { background: #d4edda; color: #155724; }
+
+/* ===== Track request timeline ===== */
+.timeline {
+  display: flex;
+  align-items: center;
+  margin: 24px 0;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.timeline .step {
+  padding: 6px 12px;
+  border-radius: 20px;
+  background: #eee;
+  color: #777;
+  font-size: 0.9rem;
+}
+.timeline .step.done { background: #2e7d32; color: #fff; }
+.timeline .arrow { color: #999; }
+
+/* ===== Utility ===== */
+.muted { color: #666; font-size: 0.9rem; }
+.center { text-align: center; }
+.top-actions { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 8px; }
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  main { margin: 12px; padding: 16px; }
+  header { padding: 10px 14px; }
+  header nav a { margin-left: 10px; font-size: 0.85rem; }
+  .actions { justify-content: stretch; }
+  .actions .btn { flex: 1; }
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Report Waste — Waste Reporting</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <span class="logo">♻️ WasteReport</span>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="my-reports.html">My Reports</a>
+      <a href="login.html">Profile</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Report a waste problem</h1>
+
+    <form onsubmit="event.preventDefault(); window.location.href='my-reports.html';">
+      <label for="description">Description</label>
+      <textarea id="description" placeholder="Describe the waste you see..." required></textarea>
+
+      <label for="photo">Photo</label>
+      <input type="file" id="photo" accept="image/*">
+
+      <label>Location</label>
+      <div class="map-area" onclick="this.textContent='📍 Pin placed (mock map)';">
+        Map area — tap to place pin
+      </div>
+
+      <label for="type">Waste type</label>
+      <select id="type" required>
+        <option value="household">Household</option>
+        <option value="plastic">Plastic</option>
+        <option value="construction">Construction</option>
+        <option value="electronic">Electronic</option>
+        <option value="other">Other</option>
+      </select>
+
+      <div class="actions">
+        <a href="index.html" class="btn btn-secondary">Cancel</a>
+        <button type="submit" class="btn btn-primary">Submit report</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
